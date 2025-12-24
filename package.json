@@ -9,7 +9,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "download-model": "node scripts/download-model.js",
-    "postinstall": "npm run download-model"
+    "postinstall": "npm run download-model",
+    "check-config": "node scripts/check-cloudflare-config.js"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.952.0",
